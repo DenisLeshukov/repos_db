@@ -1,0 +1,11 @@
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\bin\Debug\WorkDB_Leshukov.exe.config
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\bin\Debug\WorkDB_Leshukov.exe
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\bin\Debug\WorkDB_Leshukov.pdb
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.csproj.AssemblyReference.cache
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.Form1.resources
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.Properties.Resources.resources
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.csproj.GenerateResource.cache
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.csproj.CoreCompileInputs.cache
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.exe
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.pdb
+C:\Users\Leshu\source\repos\WorkDB_Leshukov\obj\Debug\WorkDB_Leshukov.exe.config
